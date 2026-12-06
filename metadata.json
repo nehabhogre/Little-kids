@@ -1,0 +1,6 @@
+{
+  "name": "Little Champion",
+  "description": "Fun and interactive preschool learning app for ages 3-7 featuring ABC Alphabet World, Number Adventure 1-20, Maths Fun, 100 Smart Kids GK questions, and Coloring Fun: My Creative Art Studio with 30+ pictures, 20 colors, bucket fill, brush, and saved gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

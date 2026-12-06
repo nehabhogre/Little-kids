@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Centered within 66dp safe zone (canvas 108dp, center 54, 54) -->
+    <!-- Crown on top -->
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M38,36 L44,43 L54,32 L64,43 L70,36 L68,48 L40,48 Z" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M38,36 L44,43 L54,35 L64,43 L70,36"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF" />
+    <!-- Crown Jewels -->
+    <path android:fillColor="#E91E63" android:pathData="M38,35a2,2 0 1,0 0.01,0 Z" />
+    <path android:fillColor="#2196F3" android:pathData="M54,31a2.5,2.5 0 1,0 0.01,0 Z" />
+    <path android:fillColor="#E91E63" android:pathData="M70,35a2,2 0 1,0 0.01,0 Z" />
+    
+    <!-- Trophy Cup Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,46 L72,46 C72,62 64,68 54,70 C44,68 36,62 36,46 Z" />
+    
+    <!-- Trophy Handles -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M36,48 C27,48 27,62 38,62 M72,48 C81,48 81,62 70,62" />
+
+    <!-- Trophy Stem and Base -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51,70 L57,70 L58,76 L50,76 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,76 L66,76 C67.5,76 68,78 68,80 L40,80 C40,78 40.5,76 42,76 Z" />
+
+    <!-- Big Champion Star inside Cup -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M54,49 L56.5,54.5 L62.5,55.2 L58,59.3 L59.3,65.2 L54,62.2 L48.7,65.2 L50,59.3 L45.5,55.2 L51.5,54.5 Z" />
+    
+    <!-- Sparkles -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,36 l1.5,3 l3,1.5 l-3,1.5 l-1.5,3 l-1.5,-3 l-3,-1.5 l3,-1.5 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,34 l1.5,3 l3,1.5 l-3,1.5 l-1.5,3 l-1.5,-3 l-3,-1.5 l3,-1.5 z" />
+</vector>
